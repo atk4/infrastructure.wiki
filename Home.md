@@ -1,4 +1,4 @@
-Agile Toolkit infrastructure is awesome (I set up infrastructures like those for major UK companies for my day job at https://and.digital, more info on https://nearly.guru/devops)
+Agile Toolkit infrastructure is awesome (I build infrastructures like that for major UK companies - for my day job at https://and.digital. More info https://nearly.guru/devops)
 
 Just commit and the magic will happen!
 
