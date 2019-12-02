@@ -24,7 +24,7 @@ If repository already exist, process is slightly more complex and would import s
 
 ## ATK build image
 
-All builds are using Docker image provisioned here: https://github.com/atk4/image. To add new PHP version support, create new sub-folder and run "make" (which will create Dockerfile inside your folder). If you are modifying Dockerfile you should also run make to update respective Dockerfile's in subfolders.
+All builds are using Docker image provisioned here: https://github.com/atk4/image. Root folder is for latest PHP version and sub-folders for legacy PHP versions. To add new PHP version support, create new sub-folder and run "make" (which will create Dockerfile inside your folder). If you are modifying Dockerfile you should also run make to update respective Dockerfile's in subfolders.
 
 After pushing into master, builds should start here: https://hub.docker.com/repository/docker/atk4/image/builds. If new version tag should be supported for PHP, add automated build config by linking respective 7.x/Dockerfile with a tag.
 
