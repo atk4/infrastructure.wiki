@@ -53,3 +53,9 @@ Starting from version 2.0 we're squishing all PRs, therefore "master" branch wil
 ## Setting up new repositories
 
 Copy .github folder form existing project (e.g. atk4/dsql) into the new project and test.
+
+## In case of problem
+
+Create Issue for the infrastructure problem!
+
+Happy hacking!
