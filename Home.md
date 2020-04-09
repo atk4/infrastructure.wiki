@@ -6,7 +6,38 @@ Just commit and the magic will happen!
 
 All infrastructure for Agile Toolkit is coded. Some of it is managed by terraform, some other things are implemented through Github Actions / Workflows. It's simple enough for anyone to modify and any change can be requested through PR.
 
+## Core and Add-on repositories
+
+ATK hosts over 20 repositories some of those are core: ("ui", "dsql", "data", "core" and "api"), and many others are Add-ons: ("login", "outbox", "report" etc). Over the time add-ons may transfer into "core" repository status. Rules around "add-on" repositories are more relaxed.
+
 ## Contributors, Maintainers and Owners
+
+Due to GitHub changes, we're now limited no number of "owners" we can have on our current data plan, but we can have unlimited number of contributors. Each contributor can have a permission (explained here: https://help.github.com/en/github/setting-up-and-managing-organizations-and-teams/repository-permission-levels-for-an-organization#permission-levels-for-repositories-owned-by-an-organization)
+
+ATK manages owners, contributors and maintainers through terraform and grants permissions on per-repository basis individually.
+
+### Anonymous Contributors
+
+ATK is open-source and always welcomes contributors. **Anyone** can create PR into any public ATK repository by forking. There are two limitations however:
+
+ - some status checks will not run
+ - limited access to ticket / PR management
+ - may be difficult to collaborate on branches with others
+
+### Contributors
+
+When someone is contributing consistently, ATK community is willing to promote them to ATK Contributor. That's done by including their name: https://github.com/atk4/infrastructure/blob/master/projects/agiletoolkit.org/github/agiletoolkit.org/github.tf#L19 (github_contributors). This gives the following extra permissions:
+
+ - maintain permission for add-on repositories, so that they can approve PRs in repos such as "atk4/login"
+ - push permissions for core repositories, so that they can use "feature/abc" in "atk4/core"
+
+### Maintainers
+
+Contributors with good judgement and willingness to work with others as a team will be promoted to Maintainers. (https://github.com/atk4/infrastructure/pull/3). Maintainers get extra permissions for:
+ - maintain core repositories, approve/reject PRs, gete branches, make releases etc.
+
+
+
 
 Contributor can be anyone who has created several PRs into ATK repositories. Once they are added into Contributor group, they'll be able to review+merge other people PRs for add-ons and push new feature branches into core repositories.
 
